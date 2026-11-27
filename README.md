@@ -37,9 +37,9 @@ FIF epochs**, respectively. For MEG, download the `derivatives/preprocessed/`
 files and `sourcedata/sample_attributes_P1.csv` from the selected snapshot.
 Keep each participant's `preprocessed_PX-epo.fif`, `-epo-1.fif`, `-epo-2.fif`,
 and `-epo-3.fif` together under `raw_meg/sub-XX/` so MNE can read the split
-recording. The [dataset authors' page](https://vicco-group.github.io/THINGS-data/)
-and [upstream download instructions](https://github.com/feroooooo/NeuroBridge#data-preparation)
-provide further dataset details.
+recording. Further dataset details are available from the
+[THINGS-EEG2 authors](https://github.com/gifale95/eeg_encoding#data-availability)
+and [THINGS-MEG authors](https://vicco-group.github.io/THINGS-data/).
 
 After downloading and preprocessing, the training layout is:
 
@@ -145,7 +145,7 @@ python preprocess/extract_features.py --config configs/eeg_intra.json \
 EEG source files follow `sub-XX/ses-XX/raw_eeg_{training,test}.npy`, with
 four sessions per participant. EEG uses training-only MVNN and 0 <= t < 1 s.
 The MEG script starts from the 200 Hz preprocessed FIF epochs, image set,
-and `sourcedata/sample_attributes_P1.csv` described upstream; it adds no
+and `sourcedata/sample_attributes_P1.csv` listed above; it adds no
 extra z-score normalization. Both scripts support `--subjects 1`.
 
 Image extraction expects `train_images/<concept>/<image>` and
@@ -153,8 +153,3 @@ Image extraction expects `train_images/<concept>/<image>` and
 use `configs/meg_intra.json` and the corresponding image directory. EEG
 extracts encoder states 15/30/45 and MEG 9/18/27 from the 45-layer model.
 
-## Acknowledgements
-
-The preprocessing workflow derives from
-[NeuroBridge](https://github.com/feroooooo/NeuroBridge). The upstream MIT
-copyright notice is retained in `LICENSE`; see `NOTICE` for attribution.

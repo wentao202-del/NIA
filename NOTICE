@@ -1,6 +1,0 @@
-NIA is developed from a workspace built on NeuroBridge.
-The original MIT license and Copyright (c) 2025 Wenjiang Zhang are
-retained in LICENSE. The EEG/MEG preprocessing scripts adapt that workflow.
-
-THINGS datasets, stimulus images, and pretrained InternViT weights are
-separate resources covered by their respective licenses and terms.

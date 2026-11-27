@@ -1,8 +1,4 @@
-"""Paper-protocol preprocessing, adapted from the original MIT-licensed workflow.
-
-See NOTICE for attribution. Raw scientific transformations retain their
-original implementation; output paths and CLI options are made portable.
-"""
+"""Prepare THINGS-MEG arrays and the corresponding stimulus images."""
 
 import os
 import shutil
