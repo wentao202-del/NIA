@@ -1,0 +1,10 @@
+mne==1.9.0
+scipy==1.14.1
+scikit-learn==1.6.1
+pandas==2.2.3
+transformers==4.49.0
+torchvision==0.21.0
+Pillow==12.1.0
+timm==1.0.24
+einops==0.8.1
+huggingface-hub==0.36.1
